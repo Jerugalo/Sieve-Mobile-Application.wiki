@@ -1,1 +1,13 @@
-The Sieve app is a scheduling app that you can use by creating new tasks with the plus in the top right of the home page. To create a task, type the name of the task that you want to make, select a type of task, priority, and class, and if you so choose, type a note to yourself and add some alarms. Next, click create task at the bottom of the screen. This will take you to the home page once more, where you will see your first task! To edit the task, tap details, then edit task, and then make your changes. After making your changes, click the save button at the bottom to save them. To begin work on a task, click the Begin button in the bottom right. This will take you to a screen that shows you the task you are now working on, and an animation. To finish the task, and delete it, click the checkmark in the bottom right. To finish working on the task without deleting it, click the x button in the bottom right. If you want to change the theme of the app to one of our other 5 themes, click on the three bars in the upper right of the homepage and select a theme you want to use. The app will then change its theme! To delete alarms, or classes, go to the settings page and click clear alarms or clear classes, which will delete ALL classes or alarms.
+# The Home Page
+The home page is where all your tasks will appear. Each task will be displayed with its title, a priority color, and a button to begin the task. Currently, tasks are sorted in order of when they were input, but they will soon be automatically sorted by due date and priority.
+The button to the settings menu is in the top left, and the button to add a task is in the top right.
+# The Settings Menu
+In the settings menu, you can change your notification settings, colors, and classes. Currently, you can clear all alarms, change the app theme, and delete classrooms from this menu.
+# Adding a Task
+This page contains multiple prompts to formulate your task.
+Habits are tasks to be performed regularly - multiple times per week, for instance. Assignments are one-time tasks such as homework. Projects are larger assignments that have a specific due date, but need more than one session of work to complete.
+To add a classroom, click on the dropdown menu beside "Class" and select "Create New Classroom".
+# Task Details
+This page displays all information about a task you've previously created. To edit task information, you **must** click "Edit Task", change any information, and then click "Save". Otherwise, the changes will not be saved.
+# Working on a Task
+Click the check mark to signify you've completed a task, and the X to signify you're going to work on it later. You can also view the task details from this page.
